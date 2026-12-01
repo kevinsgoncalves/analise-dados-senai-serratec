@@ -1,10 +1,21 @@
-__pycache__/
-.vscode/
-.DS_Store/
+# Sistemas Operacionais (macOS e Windows)
+.DS_Store
+Thumbs.db
+desktop.ini
 
+# Python e Ambientes Virtuais
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Editores
+.vscode/
+.idea/
+
+# Materiais de aula locais
 *.txt
 *.pdf
 *.ppt
 *.pptx
-
-.DS_Store
