@@ -10,4 +10,11 @@
 
 nome = input(f'Digite seu nome: ')
 idade = int(input(f'Digite sua idade: '))
-condicao = 
+print(f"\nResponda com S ou N\n")
+deficiente_fisico = input("Possui alguma imobilidade: ")
+gestante = input("É gestante: ")
+
+if (idade > 65) or (deficiente_fisico == "S" or deficiente_fisico == "s") or (gestante == "S" or gestante == "s"):
+    print(f'{nome}, {idade} anos, Fila Preferêncial.')
+else: 
+    print(f'{nome}, {idade} anos, Fila Normal.')
